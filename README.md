@@ -1,2 +1,8 @@
-# C_3
-Garbage values by using malloc
+#include<stdio.h>
+#include<stdlib.h>
+int main(){
+int*p=malloc(3*size of (int));
+printf("malloc:%d %d %d",p[0],p[1],p[2]);
+free(p);
+return 0;
+}
